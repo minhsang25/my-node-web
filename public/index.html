@@ -1,12 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello Node</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invoices Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Hello from Node.js and Express 🚀</h1>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>Invoices</h1>
+                <p>There are 8 total invoices</p>
+            </div>
+            <div class="header-actions">
+                <div class="filter">
+                    <button class="filter-button">
+                        Filter by status
+                        <span class="arrow-down">▼</span>
+                    </button>
+                </div>
+                <button class="new-invoice-btn">
+                    <span class="plus">+</span>
+                    New Invoice
+                </button>
+            </div>
+        </header>
+
+        <main class="invoice-list">
+            <div class="invoice-item">
+                <div class="invoice-id">#731780</div>
+                <div class="due-date">Due 31 Mar 2025</div>
+                <div class="client">Ashley Brooks</div>
+                <div class="amount">$ 144455.00</div>
+                <div class="status paid">Paid</div>
+            </div>
+            <!-- Repeat similar structure for other invoices -->
+        </main>
+    </div>
 </body>
 </html>
